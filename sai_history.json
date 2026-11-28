@@ -3969,7 +3969,7 @@
   },
   {
     "date": "2026-11-28",
-    "sai": 33,
+    "sai": 38,
     "status": "MODERATE",
     "components": {
       "launches": {
@@ -3977,8 +3977,8 @@
         "reason": "Falcon 9 Block 5 | USSF-380 (Government/Top Secret)"
       },
       "geomagnetic": {
-        "score": 27.8,
-        "reason": "Kp 3.3, quiet geomagnetic field"
+        "score": 53.9,
+        "reason": "Kp 4.7, G1 storm watch"
       },
       "solar": {
         "score": 0,
