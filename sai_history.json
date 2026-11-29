@@ -3997,5 +3997,36 @@
         "reason": "LUNR moved 9.4% today"
       }
     }
+  },
+  {
+    "date": "2026-11-29",
+    "sai": 33,
+    "status": "MODERATE",
+    "components": {
+      "launches": {
+        "score": 55.0,
+        "reason": "Long March 6C | 4 satellites (Earth Science)"
+      },
+      "geomagnetic": {
+        "score": 16.7,
+        "reason": "Kp 2.0, quiet geomagnetic field"
+      },
+      "solar": {
+        "score": 0,
+        "reason": "No significant flare activity"
+      },
+      "neo": {
+        "score": 62.9,
+        "reason": "2019 XF2 passing at 3.1 lunar distances"
+      },
+      "exoplanets": {
+        "score": 10,
+        "reason": "2 confirmed this month vs 51 avg"
+      },
+      "stock_volatility": {
+        "score": 100,
+        "reason": "LUNR moved 9.4% today"
+      }
+    }
   }
 ]
