@@ -4000,7 +4000,7 @@
   },
   {
     "date": "2026-11-29",
-    "sai": 33,
+    "sai": 31,
     "status": "MODERATE",
     "components": {
       "launches": {
@@ -4008,8 +4008,8 @@
         "reason": "Long March 6C | 4 satellites (Earth Science)"
       },
       "geomagnetic": {
-        "score": 16.7,
-        "reason": "Kp 2.0, quiet geomagnetic field"
+        "score": 11.1,
+        "reason": "Kp 1.3, quiet geomagnetic field"
       },
       "solar": {
         "score": 0,
