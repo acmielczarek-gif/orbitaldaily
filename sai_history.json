@@ -4028,5 +4028,36 @@
         "reason": "LUNR moved 9.4% today"
       }
     }
+  },
+  {
+    "date": "2026-11-30",
+    "sai": 29,
+    "status": "MODERATE",
+    "components": {
+      "launches": {
+        "score": 51.7,
+        "reason": "Falcon 9 Block 5 | USSF-380 (Government/Top Secret)"
+      },
+      "geomagnetic": {
+        "score": 5.6,
+        "reason": "Kp 0.7, quiet geomagnetic field"
+      },
+      "solar": {
+        "score": 0,
+        "reason": "No significant flare activity"
+      },
+      "neo": {
+        "score": 62.9,
+        "reason": "2019 XF2 passing at 3.1 lunar distances"
+      },
+      "exoplanets": {
+        "score": 10,
+        "reason": "2 confirmed this month vs 51 avg"
+      },
+      "stock_volatility": {
+        "score": 100,
+        "reason": "LUNR moved 12.0% today"
+      }
+    }
   }
 ]
