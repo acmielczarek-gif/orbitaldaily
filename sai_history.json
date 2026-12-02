@@ -4093,11 +4093,11 @@
   },
   {
     "date": "2026-12-02",
-    "sai": 27,
+    "sai": 25,
     "status": "MODERATE",
     "components": {
       "launches": {
-        "score": 48.3,
+        "score": 47.5,
         "reason": "Falcon 9 Block 5 | CHORUS (Earth Science)"
       },
       "geomagnetic": {
@@ -4117,8 +4117,8 @@
         "reason": "0 confirmed this month vs 30 avg"
       },
       "stock_volatility": {
-        "score": 60,
-        "reason": "RKLB moved 7.2% today"
+        "score": 30,
+        "reason": "LUNR moved 2.2% today"
       }
     }
   }
