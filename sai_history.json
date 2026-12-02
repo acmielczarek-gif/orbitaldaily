@@ -4090,5 +4090,36 @@
         "reason": "LUNR moved 9.6% today"
       }
     }
+  },
+  {
+    "date": "2026-12-02",
+    "sai": 27,
+    "status": "MODERATE",
+    "components": {
+      "launches": {
+        "score": 48.3,
+        "reason": "Falcon 9 Block 5 | CHORUS (Earth Science)"
+      },
+      "geomagnetic": {
+        "score": 8.3,
+        "reason": "Kp 1.0, quiet geomagnetic field"
+      },
+      "solar": {
+        "score": 0,
+        "reason": "No significant flare activity"
+      },
+      "neo": {
+        "score": 62.9,
+        "reason": "2019 XF2 passing at 3.1 lunar distances"
+      },
+      "exoplanets": {
+        "score": 10,
+        "reason": "0 confirmed this month vs 30 avg"
+      },
+      "stock_volatility": {
+        "score": 60,
+        "reason": "RKLB moved 7.2% today"
+      }
+    }
   }
 ]
