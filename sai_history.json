@@ -4124,16 +4124,16 @@
   },
   {
     "date": "2026-12-03",
-    "sai": 30,
+    "sai": 32,
     "status": "MODERATE",
     "components": {
       "launches": {
-        "score": 56.7,
+        "score": 58.3,
         "reason": "Falcon 9 Block 5 | CHORUS (Earth Science)"
       },
       "geomagnetic": {
-        "score": 8.3,
-        "reason": "Kp 1.0, quiet geomagnetic field"
+        "score": 19.4,
+        "reason": "Kp 2.3, quiet geomagnetic field"
       },
       "solar": {
         "score": 0,
@@ -4145,11 +4145,11 @@
       },
       "exoplanets": {
         "score": 10,
-        "reason": "0 confirmed this month vs 30 avg"
+        "reason": "1 confirmed this month vs 30 avg"
       },
       "stock_volatility": {
         "score": 60,
-        "reason": "SPCE moved 7.7% today"
+        "reason": "SPCE moved 6.3% today"
       }
     }
   }
