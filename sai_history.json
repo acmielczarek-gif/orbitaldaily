@@ -4152,5 +4152,36 @@
         "reason": "SPCE moved 6.3% today"
       }
     }
+  },
+  {
+    "date": "2026-12-04",
+    "sai": 34,
+    "status": "MODERATE",
+    "components": {
+      "launches": {
+        "score": 58.3,
+        "reason": "Falcon 9 Block 5 | CHORUS (Earth Science)"
+      },
+      "geomagnetic": {
+        "score": 27.8,
+        "reason": "Kp 3.3, quiet geomagnetic field"
+      },
+      "solar": {
+        "score": 0,
+        "reason": "No significant flare activity"
+      },
+      "neo": {
+        "score": 62.9,
+        "reason": "2019 XF2 passing at 3.1 lunar distances"
+      },
+      "exoplanets": {
+        "score": 10,
+        "reason": "1 confirmed this month vs 30 avg"
+      },
+      "stock_volatility": {
+        "score": 60,
+        "reason": "SPCE moved 7.1% today"
+      }
+    }
   }
 ]
