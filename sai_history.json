@@ -4221,12 +4221,12 @@
     "status": "MODERATE",
     "components": {
       "launches": {
-        "score": 52.5,
-        "reason": "Falcon 9 Block 5 | NROL-132 (Government/Top Secret)"
+        "score": 47.5,
+        "reason": "Falcon 9 Block 5 | NROL-53 (Government/Top Secret)"
       },
       "geomagnetic": {
-        "score": 5.6,
-        "reason": "Kp 0.7, quiet geomagnetic field"
+        "score": 13.9,
+        "reason": "Kp 1.7, quiet geomagnetic field"
       },
       "solar": {
         "score": 0,
