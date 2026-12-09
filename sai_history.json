@@ -4307,5 +4307,36 @@
         "reason": "SPCE moved 4.2% today"
       }
     }
+  },
+  {
+    "date": "2026-12-09",
+    "sai": 28,
+    "status": "MODERATE",
+    "components": {
+      "launches": {
+        "score": 56.7,
+        "reason": "Falcon 9 Block 5 | NROL-53 (Government/Top Secret)"
+      },
+      "geomagnetic": {
+        "score": 5.6,
+        "reason": "Kp 0.7, quiet geomagnetic field"
+      },
+      "solar": {
+        "score": 0,
+        "reason": "No significant flare activity"
+      },
+      "neo": {
+        "score": 45.3,
+        "reason": "2010 VQ passing at 4.6 lunar distances"
+      },
+      "exoplanets": {
+        "score": 10,
+        "reason": "1 confirmed this month vs 30 avg"
+      },
+      "stock_volatility": {
+        "score": 60,
+        "reason": "SPCX moved 5.4% today"
+      }
+    }
   }
 ]
