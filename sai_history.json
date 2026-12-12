@@ -4403,16 +4403,16 @@
   },
   {
     "date": "2026-12-12",
-    "sai": 33,
+    "sai": 28,
     "status": "MODERATE",
     "components": {
       "launches": {
-        "score": 62.5,
-        "reason": "Angara 1.2 | Kosmos (Unknown Payload) (Government/Top Secret)"
+        "score": 57.5,
+        "reason": "Electron | BlackSky Gen-3 6 (Earth Science)"
       },
       "geomagnetic": {
-        "score": 30.6,
-        "reason": "Kp 3.7, quiet geomagnetic field"
+        "score": 13.9,
+        "reason": "Kp 1.7, quiet geomagnetic field"
       },
       "solar": {
         "score": 0,
