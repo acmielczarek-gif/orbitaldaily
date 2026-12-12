@@ -4400,5 +4400,36 @@
         "reason": "LUNR moved 4.7% today"
       }
     }
+  },
+  {
+    "date": "2026-12-12",
+    "sai": 33,
+    "status": "MODERATE",
+    "components": {
+      "launches": {
+        "score": 62.5,
+        "reason": "Angara 1.2 | Kosmos (Unknown Payload) (Government/Top Secret)"
+      },
+      "geomagnetic": {
+        "score": 30.6,
+        "reason": "Kp 3.7, quiet geomagnetic field"
+      },
+      "solar": {
+        "score": 0,
+        "reason": "No significant flare activity"
+      },
+      "neo": {
+        "score": 45.3,
+        "reason": "2010 VQ passing at 4.6 lunar distances"
+      },
+      "exoplanets": {
+        "score": 10,
+        "reason": "3 confirmed this month vs 30 avg"
+      },
+      "stock_volatility": {
+        "score": 30,
+        "reason": "LUNR moved 4.7% today"
+      }
+    }
   }
 ]
