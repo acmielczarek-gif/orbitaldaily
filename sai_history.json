@@ -4439,11 +4439,11 @@
     "components": {
       "launches": {
         "score": 57.5,
-        "reason": "Electron | BlackSky Gen-3 6 (Earth Science)"
+        "reason": "Falcon 9 Block 5 | USSF-321 (Government/Top Secret)"
       },
       "geomagnetic": {
-        "score": 2.8,
-        "reason": "Kp 0.3, quiet geomagnetic field"
+        "score": 5.6,
+        "reason": "Kp 0.7, quiet geomagnetic field"
       },
       "solar": {
         "score": 0,
