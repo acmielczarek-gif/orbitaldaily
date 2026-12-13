@@ -4431,5 +4431,36 @@
         "reason": "LUNR moved 4.7% today"
       }
     }
+  },
+  {
+    "date": "2026-12-13",
+    "sai": 23,
+    "status": "LOW",
+    "components": {
+      "launches": {
+        "score": 57.5,
+        "reason": "Electron | BlackSky Gen-3 6 (Earth Science)"
+      },
+      "geomagnetic": {
+        "score": 2.8,
+        "reason": "Kp 0.3, quiet geomagnetic field"
+      },
+      "solar": {
+        "score": 0,
+        "reason": "No significant flare activity"
+      },
+      "neo": {
+        "score": 6.7,
+        "reason": "2018 FQ4 passing at 16.7 lunar distances"
+      },
+      "exoplanets": {
+        "score": 10,
+        "reason": "3 confirmed this month vs 30 avg"
+      },
+      "stock_volatility": {
+        "score": 30,
+        "reason": "LUNR moved 4.7% today"
+      }
+    }
   }
 ]
