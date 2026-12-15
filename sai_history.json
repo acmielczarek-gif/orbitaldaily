@@ -4493,5 +4493,36 @@
         "reason": "LUNR moved 4.7% today"
       }
     }
+  },
+  {
+    "date": "2026-12-15",
+    "sai": 29,
+    "status": "MODERATE",
+    "components": {
+      "launches": {
+        "score": 56.7,
+        "reason": "Falcon 9 Block 5 | USSF-321 (Government/Top Secret)"
+      },
+      "geomagnetic": {
+        "score": 19.4,
+        "reason": "Kp 2.3, quiet geomagnetic field"
+      },
+      "solar": {
+        "score": 0,
+        "reason": "No significant flare activity"
+      },
+      "neo": {
+        "score": 6.7,
+        "reason": "2018 FQ4 passing at 16.7 lunar distances"
+      },
+      "exoplanets": {
+        "score": 10,
+        "reason": "3 confirmed this month vs 30 avg"
+      },
+      "stock_volatility": {
+        "score": 100,
+        "reason": "SPCE moved 9.5% today"
+      }
+    }
   }
 ]
