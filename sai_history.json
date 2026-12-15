@@ -4496,16 +4496,16 @@
   },
   {
     "date": "2026-12-15",
-    "sai": 29,
+    "sai": 28,
     "status": "MODERATE",
     "components": {
       "launches": {
-        "score": 56.7,
-        "reason": "Falcon 9 Block 5 | USSF-321 (Government/Top Secret)"
+        "score": 46.7,
+        "reason": "HASTE | Blizzard (Government/Top Secret)"
       },
       "geomagnetic": {
-        "score": 19.4,
-        "reason": "Kp 2.3, quiet geomagnetic field"
+        "score": 30.6,
+        "reason": "Kp 3.7, quiet geomagnetic field"
       },
       "solar": {
         "score": 0,
