@@ -4589,16 +4589,16 @@
   },
   {
     "date": "2026-12-18",
-    "sai": 23,
+    "sai": 22,
     "status": "LOW",
     "components": {
       "launches": {
-        "score": 40.0,
-        "reason": "Ariane 62 | Metop-SG B1 (Earth Science)"
+        "score": 45.8,
+        "reason": "Long March 6A | Yaogan 50-05 (Government/Top Secret)"
       },
       "geomagnetic": {
-        "score": 13.9,
-        "reason": "Kp 1.7, quiet geomagnetic field"
+        "score": 8.3,
+        "reason": "Kp 1.0, quiet geomagnetic field"
       },
       "solar": {
         "score": 0,
@@ -4609,12 +4609,12 @@
         "reason": "2018 FQ4 passing at 16.7 lunar distances"
       },
       "exoplanets": {
-        "score": 10,
-        "reason": "10 confirmed this month vs 31 avg"
+        "score": 0,
+        "reason": "No exoplanet data available"
       },
       "stock_volatility": {
         "score": 100,
-        "reason": "ASTS moved 12.8% today"
+        "reason": "LUNR moved 15.5% today"
       }
     }
   }
