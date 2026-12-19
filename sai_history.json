@@ -4617,5 +4617,36 @@
         "reason": "LUNR moved 15.5% today"
       }
     }
+  },
+  {
+    "date": "2026-12-19",
+    "sai": 24,
+    "status": "LOW",
+    "components": {
+      "launches": {
+        "score": 47.5,
+        "reason": "Long March 6A | Yaogan 50-05 (Government/Top Secret)"
+      },
+      "geomagnetic": {
+        "score": 8.3,
+        "reason": "Kp 1.0, quiet geomagnetic field"
+      },
+      "solar": {
+        "score": 0,
+        "reason": "No significant flare activity"
+      },
+      "neo": {
+        "score": 6.7,
+        "reason": "2018 FQ4 passing at 16.7 lunar distances"
+      },
+      "exoplanets": {
+        "score": 10,
+        "reason": "10 confirmed this month vs 31 avg"
+      },
+      "stock_volatility": {
+        "score": 100,
+        "reason": "LUNR moved 15.5% today"
+      }
+    }
   }
 ]
