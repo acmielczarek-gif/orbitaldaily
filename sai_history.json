@@ -4620,12 +4620,12 @@
   },
   {
     "date": "2026-12-19",
-    "sai": 24,
+    "sai": 22,
     "status": "LOW",
     "components": {
       "launches": {
-        "score": 47.5,
-        "reason": "Long March 6A | Yaogan 50-05 (Government/Top Secret)"
+        "score": 42.5,
+        "reason": "Ariane 62 | Metop-SG B1 (Earth Science)"
       },
       "geomagnetic": {
         "score": 8.3,
