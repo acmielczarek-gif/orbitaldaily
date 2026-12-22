@@ -4717,8 +4717,8 @@
     "status": "LOW",
     "components": {
       "launches": {
-        "score": 51.7,
-        "reason": "Ariane 62 | Metop-SG B1 (Earth Science)"
+        "score": 50.0,
+        "reason": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?) (Government/Top Secret)"
       },
       "geomagnetic": {
         "score": 5.6,
@@ -4738,7 +4738,7 @@
       },
       "stock_volatility": {
         "score": 100,
-        "reason": "ASTS moved 16.7% today"
+        "reason": "LUNR moved 9.0% today"
       }
     }
   }
