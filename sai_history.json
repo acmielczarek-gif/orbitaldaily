@@ -4741,5 +4741,36 @@
         "reason": "LUNR moved 9.0% today"
       }
     }
+  },
+  {
+    "date": "2026-12-23",
+    "sai": 25,
+    "status": "MODERATE",
+    "components": {
+      "launches": {
+        "score": 50.0,
+        "reason": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?) (Government/Top Secret)"
+      },
+      "geomagnetic": {
+        "score": 13.9,
+        "reason": "Kp 1.7, quiet geomagnetic field"
+      },
+      "solar": {
+        "score": 0,
+        "reason": "No significant flare activity"
+      },
+      "neo": {
+        "score": 0,
+        "reason": "5693 (1993 EA passing at 20.6 lunar distances"
+      },
+      "exoplanets": {
+        "score": 10,
+        "reason": "10 confirmed this month vs 31 avg"
+      },
+      "stock_volatility": {
+        "score": 100,
+        "reason": "LUNR moved 9.0% today"
+      }
+    }
   }
 ]
