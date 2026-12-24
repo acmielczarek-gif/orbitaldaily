@@ -4775,16 +4775,16 @@
   },
   {
     "date": "2026-12-24",
-    "sai": 26,
+    "sai": 31,
     "status": "MODERATE",
     "components": {
       "launches": {
-        "score": 46.7,
-        "reason": "Electron | BlackSky Gen-3 7 (Earth Science)"
+        "score": 57.5,
+        "reason": "Long March 2C | Yaogan 51-01 to 03 (Government/Top Secret)"
       },
       "geomagnetic": {
-        "score": 33.3,
-        "reason": "Kp 4.0, quiet geomagnetic field"
+        "score": 47.2,
+        "reason": "Kp 5.7, quiet geomagnetic field"
       },
       "solar": {
         "score": 0,
@@ -4799,8 +4799,8 @@
         "reason": "10 confirmed this month vs 31 avg"
       },
       "stock_volatility": {
-        "score": 60,
-        "reason": "ASTS moved 5.2% today"
+        "score": 30,
+        "reason": "ASTS moved 2.6% today"
       }
     }
   }
