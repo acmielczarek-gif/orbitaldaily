@@ -4806,12 +4806,12 @@
   },
   {
     "date": "2026-12-25",
-    "sai": 25,
-    "status": "MODERATE",
+    "sai": 24,
+    "status": "LOW",
     "components": {
       "launches": {
-        "score": 57.5,
-        "reason": "Long March 2C | Yaogan 51-01 to 03 (Government/Top Secret)"
+        "score": 52.5,
+        "reason": "Electron | BlackSky Gen-3 7 (Earth Science)"
       },
       "geomagnetic": {
         "score": 19.4,
