@@ -4837,16 +4837,16 @@
   },
   {
     "date": "2026-12-26",
-    "sai": 22,
-    "status": "LOW",
+    "sai": 26,
+    "status": "MODERATE",
     "components": {
       "launches": {
-        "score": 52.5,
-        "reason": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?) (Government/Top Secret)"
+        "score": 58.3,
+        "reason": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7) (Government/Top Secret)"
       },
       "geomagnetic": {
-        "score": 8.3,
-        "reason": "Kp 1.0, quiet geomagnetic field"
+        "score": 19.4,
+        "reason": "Kp 2.3, quiet geomagnetic field"
       },
       "solar": {
         "score": 0,
