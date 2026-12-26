@@ -7642,5 +7642,54 @@
     "days_ahead": 6,
     "score": 5.8,
     "estimated": true
+  },
+  {
+    "predicted_on": "2026-12-26",
+    "predicted_for": "2026-12-26",
+    "days_ahead": 0,
+    "score": 3.0,
+    "estimated": false
+  },
+  {
+    "predicted_on": "2026-12-26",
+    "predicted_for": "2026-12-27",
+    "days_ahead": 1,
+    "score": 4.1,
+    "estimated": true
+  },
+  {
+    "predicted_on": "2026-12-26",
+    "predicted_for": "2026-12-28",
+    "days_ahead": 2,
+    "score": 3.5,
+    "estimated": true
+  },
+  {
+    "predicted_on": "2026-12-26",
+    "predicted_for": "2026-12-29",
+    "days_ahead": 3,
+    "score": 5.7,
+    "estimated": true
+  },
+  {
+    "predicted_on": "2026-12-26",
+    "predicted_for": "2026-12-30",
+    "days_ahead": 4,
+    "score": 4.7,
+    "estimated": true
+  },
+  {
+    "predicted_on": "2026-12-26",
+    "predicted_for": "2026-12-31",
+    "days_ahead": 5,
+    "score": 4.7,
+    "estimated": true
+  },
+  {
+    "predicted_on": "2026-12-26",
+    "predicted_for": "2027-01-01",
+    "days_ahead": 6,
+    "score": 7.5,
+    "estimated": true
   }
 ]
