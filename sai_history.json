@@ -4938,8 +4938,8 @@
         "reason": "Crewed mission on manifest: Atlas V N22 | Starliner-1"
       },
       "geomagnetic": {
-        "score": 13.9,
-        "reason": "Kp 1.7, quiet geomagnetic field"
+        "score": 25.0,
+        "reason": "Kp 3.0, quiet geomagnetic field"
       },
       "solar": {
         "score": 0,
@@ -4954,8 +4954,8 @@
         "reason": "10 confirmed this month vs 31 avg"
       },
       "stock_volatility": {
-        "score": 60,
-        "reason": "LUNR moved 5.6% today"
+        "score": 30,
+        "reason": "SPCE moved 3.6% today"
       }
     }
   }
