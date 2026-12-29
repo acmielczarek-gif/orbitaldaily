@@ -4927,5 +4927,36 @@
         "reason": "LUNR moved 5.5% today"
       }
     }
+  },
+  {
+    "date": "2026-12-29",
+    "sai": 32,
+    "status": "MODERATE",
+    "components": {
+      "launches": {
+        "score": 72.5,
+        "reason": "Crewed mission on manifest: Atlas V N22 | Starliner-1"
+      },
+      "geomagnetic": {
+        "score": 19.4,
+        "reason": "Kp 2.3, quiet geomagnetic field"
+      },
+      "solar": {
+        "score": 0,
+        "reason": "No significant flare activity"
+      },
+      "neo": {
+        "score": 0.3,
+        "reason": "2019 AY3 passing at 19.9 lunar distances"
+      },
+      "exoplanets": {
+        "score": 10,
+        "reason": "10 confirmed this month vs 31 avg"
+      },
+      "stock_volatility": {
+        "score": 60,
+        "reason": "LUNR moved 5.6% today"
+      }
+    }
   }
 ]
