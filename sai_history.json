@@ -4961,16 +4961,16 @@
   },
   {
     "date": "2026-12-30",
-    "sai": 35,
+    "sai": 31,
     "status": "MODERATE",
     "components": {
       "launches": {
-        "score": 77.5,
+        "score": 70.0,
         "reason": "Crewed mission on manifest: Atlas V N22 | Starliner-1"
       },
       "geomagnetic": {
-        "score": 33.3,
-        "reason": "Kp 4.0, quiet geomagnetic field"
+        "score": 27.8,
+        "reason": "Kp 3.3, quiet geomagnetic field"
       },
       "solar": {
         "score": 0,
@@ -4986,7 +4986,7 @@
       },
       "stock_volatility": {
         "score": 30,
-        "reason": "SPCE moved 3.6% today"
+        "reason": "ASTS moved 4.8% today"
       }
     }
   }
