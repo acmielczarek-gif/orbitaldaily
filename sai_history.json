@@ -5020,5 +5020,36 @@
         "reason": "SPCE moved 3.8% today"
       }
     }
+  },
+  {
+    "date": "2027-01-01",
+    "sai": 29,
+    "status": "MODERATE",
+    "components": {
+      "launches": {
+        "score": 70.0,
+        "reason": "Crewed mission on manifest: Atlas V N22 | Starliner-1"
+      },
+      "geomagnetic": {
+        "score": 16.7,
+        "reason": "Kp 2.0, quiet geomagnetic field"
+      },
+      "solar": {
+        "score": 0,
+        "reason": "No significant flare activity"
+      },
+      "neo": {
+        "score": 0.3,
+        "reason": "2019 AY3 passing at 19.9 lunar distances"
+      },
+      "exoplanets": {
+        "score": 10,
+        "reason": "0 confirmed this month vs 32 avg"
+      },
+      "stock_volatility": {
+        "score": 30,
+        "reason": "SPCE moved 3.8% today"
+      }
+    }
   }
 ]
